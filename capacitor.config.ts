@@ -2,7 +2,7 @@ import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.galaxystorm.app',
-  appName: 'Galaxy Storm Radio',
+  appName: 'Galaxy Storm Radio Live',
   webDir: 'dist',
   server: {
     androidScheme: 'https'
